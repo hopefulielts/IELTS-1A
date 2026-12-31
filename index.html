@@ -48,7 +48,8 @@ a.l:active{transform:translateY(2px);box-shadow:0 1px 0 var(--skyd)}
    ============================================================ */
 var SEMESTERS = [
   { name: "Semester 6", current: true, lessons: [
-    { title: "Lesson 6", topic: "Life Update", link: "semester6/lesson6/" }
+    { title: "Lesson 6", topic: "Life Update", link: "semester6/lesson6/" },
+    { title: "Lesson 7", topic: "Liking/Disliking/Habit/Yes-No questions", link: "semester6/lesson7/" }
     /* Add more like this (don't forget the comma after the line above):
     { title: "Lesson 7", topic: "Your topic", link: "semester6/lesson7/" } */
   ]}
@@ -60,7 +61,7 @@ SEMESTERS.forEach(function (s) {
   var d = document.createElement("details");
   if (s.current) d.open = true;
   var sm = document.createElement("summary");
-  sm.innerHTML = '<span>📚 ' + s.name + (s.current ? '<span class="tag">Current</span>' : '') + '</span><span class="arr">▼</span>';
+  sm.innerHTML = '<span>' + (s.icon || '📚') + ' ' + s.name + (s.current ? '<span class="tag">Current</span>' : '') + '</span><span class="arr">▼</span>';
   d.appendChild(sm);
   var box = document.createElement("div");
   box.className = "list";
